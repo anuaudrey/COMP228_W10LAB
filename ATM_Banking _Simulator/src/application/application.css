@@ -1,0 +1,76 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+
+.root {
+    -fx-background-color: #f1f5f9;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+}
+
+.title {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #142c48;
+}
+
+.label {
+    -fx-text-fill: #334155;
+}
+
+.balance {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #142c48;
+}
+
+.button {
+    -fx-background-color: #142c48;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 12px 20px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #254b73;
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+}
+
+.text-field,
+.password-field {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 12px;
+}
+
+.text-field:focused,
+.password-field:focused {
+    -fx-border-color: #254b73;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+}
+
+.table-view .column-header {
+    -fx-background-color: #142c48;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f8fafc;
+}
+
+.progress-indicator {
+    -fx-progress-color: #142c48;
+}
