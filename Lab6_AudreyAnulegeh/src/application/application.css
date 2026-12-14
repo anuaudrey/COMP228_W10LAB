@@ -1,0 +1,63 @@
+.root {
+    -fx-background-color: #f0f4f8;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+}
+
+.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #123b32;
+}
+
+.label {
+    -fx-text-fill: #334155;
+}
+
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 9px;
+}
+
+.text-field:focused {
+    -fx-border-color: #16634b;
+}
+
+.button {
+    -fx-background-color: #16634b;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7px;
+    -fx-padding: 12px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #23835e;
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+}
+
+.result {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #16634b;
+    -fx-background-color: #e2f0e9;
+    -fx-background-radius: 8px;
+    -fx-padding: 15px;
+}
+
+.text-area {
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.progress-indicator {
+    -fx-progress-color: #16634b;
+}
